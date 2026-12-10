@@ -1,0 +1,277 @@
+X-IT Mouse — version 1.02
+==========================
+
+FRANÇAIS · ENGLISH · ESPAÑOL · DEUTSCH (plus bas / below / más abajo / unten)
+
+
+=====================================================================
+FRANÇAIS
+=====================================================================
+
+CE QUE C'EST
+------------
+X-IT Mouse est un outil de remappage pour Windows qui distingue
+chaque souris PHYSIQUE (par Raw Input) : deux souris du même modèle
+peuvent avoir des boutons différents. Profils par application et
+par souris, anneau d'actions, gestes, couche HyperShift et un
+éditeur de macros complet (touche simple, combinaison, enfoncer,
+maintenir — durée fixe ou jusqu'à ce que vous relâchiez le bouton —,
+relâcher, clic, délai, texte, répétition et auto-fire).
+
+CE QUE CE N'EST PAS
+-------------------
+Ce n'est pas un produit Logitech et ce n'est pas affilié à Logitech.
+Ce n'est pas un pilote : il ne remplace pas les logiciels du
+fabricant pour le micrologiciel ou l'éclairage. Ce n'est pas un
+outil de triche — et notez que certains jeux interdisent les macros
+et l'auto-fire dans leurs conditions d'utilisation : à vos risques
+dans les jeux compétitifs.
+
+EXIGENCES
+---------
+- Windows 10 ou 11 (64 bits).
+- Souris quelconque pour le remappage de base (boutons captés par
+  crochet Windows / Raw Input).
+- Pour le détournement complet des boutons spéciaux (Retour, Avance,
+  Gestes, anneau) : une souris Logitech compatible HID++ sur
+  récepteur Bolt ou Lightspeed. Appareils développés et testés :
+  Logitech MX Master 4 et G502 X Plus. Sans HID++, ces boutons-là
+  peuvent ne pas être visibles par l'application.
+- Les fonctions de manette virtuelle exigent le pilote ViGEmBus
+  (à installer séparément) ; ViGEmClient.dll est inclus.
+
+INSTALLATION (mode portable)
+----------------------------
+1. Dézippez l'archive où vous voulez.
+2. Lancez IxItMouse.exe. C'est tout : rien ne s'installe.
+Votre configuration reste dans le dossier de l'application
+(ixit-mouse.json). Aucun compte, aucune télémétrie, aucune
+connexion réseau : tout est local.
+
+DÉSINSTALLATION
+---------------
+Fermez l'application et supprimez le dossier.
+
+AVERTISSEMENTS HONNÊTES
+-----------------------
+- L'exécutable n'est PAS signé numériquement. Au premier lancement,
+  Windows SmartScreen affichera probablement un avertissement :
+  cliquez « Informations complémentaires », puis « Exécuter quand
+  même » — seulement si vous avez téléchargé l'archive depuis la
+  source officielle.
+- Les outils de remappage utilisent des crochets clavier/souris :
+  certains antivirus les regardent de travers. C'est le mécanisme
+  normal de ce type d'outil, mais vous êtes averti.
+- Empreinte de l'exe officiel 1.02 (MD5) :
+  0c34bfea14aeb737463fa7cbaae67ccc
+
+LICENCE
+-------
+Logiciel gratuit. Cette archive peut être redistribuée intacte
+(sans modification). Fourni sans aucune garantie, tel quel.
+Le code source n'est pas publié.
+
+
+=====================================================================
+ENGLISH
+=====================================================================
+
+WHAT IT IS
+----------
+X-IT Mouse is a remapping tool for Windows that tells each PHYSICAL
+mouse apart (via Raw Input): two mice of the same model can have
+different buttons. Profiles per application and per mouse, an
+actions ring, gestures, a HyperShift layer, and a full macro editor
+(simple key, combo, press down, hold — fixed duration or until you
+release the button —, release, click, delay, text, repeat and
+auto-fire).
+
+WHAT IT IS NOT
+--------------
+It is not a Logitech product and is not affiliated with Logitech.
+It is not a driver: it does not replace the manufacturer's software
+for firmware or lighting. It is not a cheating tool — and note that
+some games ban macros and auto-fire in their terms of use: use at
+your own risk in competitive games.
+
+REQUIREMENTS
+------------
+- Windows 10 or 11 (64-bit).
+- Any mouse for basic remapping (buttons captured via Windows
+  hook / Raw Input).
+- For full diverting of the special buttons (Back, Forward,
+  Gestures, ring): a Logitech HID++ mouse on a Bolt or Lightspeed
+  receiver. Devices developed and tested: Logitech MX Master 4 and
+  G502 X Plus. Without HID++, those buttons may not be visible to
+  the application.
+- Virtual gamepad features require the ViGEmBus driver (installed
+  separately); ViGEmClient.dll is included.
+
+INSTALLATION (portable mode)
+----------------------------
+1. Unzip the archive wherever you like.
+2. Run IxItMouse.exe. That's it: nothing gets installed.
+Your configuration stays in the application folder
+(ixit-mouse.json). No account, no telemetry, no network
+connection: everything is local.
+
+UNINSTALL
+---------
+Close the application and delete the folder.
+
+HONEST WARNINGS
+---------------
+- The executable is NOT digitally signed. On first launch, Windows
+  SmartScreen will probably show a warning: click "More info",
+  then "Run anyway" — only if you downloaded the archive from the
+  official source.
+- Remapping tools use keyboard/mouse hooks: some antivirus
+  programs look at them sideways. That is the normal mechanism of
+  this kind of tool, but you have been warned.
+- Fingerprint of the official 1.02 exe (MD5):
+  0c34bfea14aeb737463fa7cbaae67ccc
+
+LICENSE
+-------
+Free software. This archive may be redistributed intact
+(unmodified). Provided without any warranty, as is.
+The source code is not published.
+
+
+=====================================================================
+ESPAÑOL
+=====================================================================
+
+QUÉ ES
+------
+X-IT Mouse es una herramienta de reasignación para Windows que
+distingue cada ratón FÍSICO (mediante Raw Input): dos ratones del
+mismo modelo pueden tener botones diferentes. Perfiles por
+aplicación y por ratón, anillo de acciones, gestos, capa HyperShift
+y un editor de macros completo (tecla simple, combinación, pulsar,
+mantener — duración fija o hasta que sueltes el botón —, soltar,
+clic, pausa, texto, repetición y disparo automático).
+
+QUÉ NO ES
+---------
+No es un producto de Logitech ni está afiliado a Logitech. No es
+un controlador: no sustituye el software del fabricante para el
+firmware o la iluminación. No es una herramienta de trampas — y
+ten en cuenta que algunos juegos prohíben las macros y el disparo
+automático en sus condiciones de uso: úsalo bajo tu propia
+responsabilidad en juegos competitivos.
+
+REQUISITOS
+----------
+- Windows 10 u 11 (64 bits).
+- Cualquier ratón para la reasignación básica (botones capturados
+  mediante gancho de Windows / Raw Input).
+- Para el desvío completo de los botones especiales (Atrás,
+  Adelante, Gestos, anillo): un ratón Logitech compatible con
+  HID++ con receptor Bolt o Lightspeed. Dispositivos desarrollados
+  y probados: Logitech MX Master 4 y G502 X Plus. Sin HID++, esos
+  botones pueden no ser visibles para la aplicación.
+- Las funciones de mando virtual exigen el controlador ViGEmBus
+  (a instalar por separado); ViGEmClient.dll está incluido.
+
+INSTALACIÓN (modo portable)
+---------------------------
+1. Descomprime el archivo donde quieras.
+2. Ejecuta IxItMouse.exe. Eso es todo: no se instala nada.
+Tu configuración permanece en la carpeta de la aplicación
+(ixit-mouse.json). Sin cuenta, sin telemetría, sin conexión de
+red: todo es local.
+
+DESINSTALACIÓN
+--------------
+Cierra la aplicación y borra la carpeta.
+
+ADVERTENCIAS HONESTAS
+---------------------
+- El ejecutable NO está firmado digitalmente. En el primer inicio,
+  Windows SmartScreen probablemente mostrará una advertencia: haz
+  clic en «Más información» y luego en «Ejecutar de todas formas» —
+  solo si descargaste el archivo desde la fuente oficial.
+- Las herramientas de reasignación usan ganchos de teclado/ratón:
+  algunos antivirus las miran con recelo. Es el mecanismo normal
+  de este tipo de herramienta, pero estás advertido.
+- Huella del exe oficial 1.02 (MD5):
+  0c34bfea14aeb737463fa7cbaae67ccc
+
+LICENCIA
+--------
+Software gratuito. Este archivo puede redistribuirse intacto
+(sin modificar). Se proporciona sin ninguna garantía, tal cual.
+El código fuente no se publica.
+
+
+=====================================================================
+DEUTSCH
+=====================================================================
+
+WAS ES IST
+----------
+X-IT Mouse ist ein Remapping-Tool für Windows, das jede PHYSISCHE
+Maus unterscheidet (per Raw Input): Zwei Mäuse desselben Modells
+können unterschiedliche Tasten haben. Profile pro Anwendung und
+pro Maus, ein Aktionsring, Gesten, eine HyperShift-Ebene und ein
+vollständiger Makro-Editor (einfache Taste, Kombination, drücken,
+halten — feste Dauer oder bis Sie die Taste loslassen —,
+loslassen, Klick, Verzögerung, Text, Wiederholung und Auto-Fire).
+
+WAS ES NICHT IST
+----------------
+Es ist kein Produkt von Logitech und steht in keiner Verbindung zu
+Logitech. Es ist kein Treiber: Es ersetzt nicht die Software des
+Herstellers für Firmware oder Beleuchtung. Es ist kein Cheat-Tool —
+und beachten Sie, dass manche Spiele Makros und Auto-Fire in ihren
+Nutzungsbedingungen verbieten: Verwendung in Wettkampfspielen auf
+eigenes Risiko.
+
+VORAUSSETZUNGEN
+---------------
+- Windows 10 oder 11 (64-Bit).
+- Jede Maus für das Basis-Remapping (Tasten per Windows-Hook /
+  Raw Input erfasst).
+- Für die vollständige Umleitung der Sondertasten (Zurück,
+  Vorwärts, Gesten, Ring): eine Logitech-Maus mit HID++ an einem
+  Bolt- oder Lightspeed-Empfänger. Entwickelte und getestete
+  Geräte: Logitech MX Master 4 und G502 X Plus. Ohne HID++ sind
+  diese Tasten für die Anwendung möglicherweise nicht sichtbar.
+- Die Funktionen für das virtuelle Gamepad erfordern den
+  ViGEmBus-Treiber (separat zu installieren); ViGEmClient.dll ist
+  enthalten.
+
+INSTALLATION (portabler Modus)
+-------------------------------
+1. Entpacken Sie das Archiv an einen beliebigen Ort.
+2. Starten Sie IxItMouse.exe. Das ist alles: Es wird nichts
+   installiert.
+Ihre Konfiguration bleibt im Ordner der Anwendung
+(ixit-mouse.json). Kein Konto, keine Telemetrie, keine
+Netzwerkverbindung: Alles ist lokal.
+
+DEINSTALLATION
+--------------
+Schließen Sie die Anwendung und löschen Sie den Ordner.
+
+EHRLICHE HINWEISE
+-----------------
+- Die ausführbare Datei ist NICHT digital signiert. Beim ersten
+  Start zeigt Windows SmartScreen wahrscheinlich eine Warnung:
+  Klicken Sie auf „Weitere Informationen“ und dann auf „Trotzdem
+  ausführen“ — nur, wenn Sie das Archiv aus der offiziellen Quelle
+  heruntergeladen haben.
+- Remapping-Tools verwenden Tastatur-/Maus-Hooks: Manche
+  Antivirenprogramme sehen sie schief an. Das ist der normale
+  Mechanismus dieser Art von Tool, aber Sie sind gewarnt.
+- Fingerabdruck der offiziellen Exe 1.02 (MD5):
+  0c34bfea14aeb737463fa7cbaae67ccc
+
+LIZENZ
+------
+Kostenlose Software. Dieses Archiv darf unverändert
+weiterverbreitet werden. Bereitgestellt ohne jede Garantie,
+wie es ist. Der Quellcode wird nicht veröffentlicht.
+
+Bon usage ! / Enjoy! / ¡Buen uso! / Viel Spaß!
